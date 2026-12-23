@@ -48,7 +48,7 @@ Si `developer` ha avanzado, tráelo a tu rama con `git merge origin/developer`. 
 
 ## Pruebas y CI
 
-`npm run build`. Cada PR ejecuta el check `test`: en rojo no se mergea.
+`npx vite build`. Cada PR ejecuta el check `test`: en rojo no se mergea.
 
 Lo que solo se puede probar a mano se apunta en [`docs/planificacion/TAREAS.md`](docs/planificacion/TAREAS.md).
 

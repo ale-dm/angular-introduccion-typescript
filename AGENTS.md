@@ -54,7 +54,7 @@ Si un dato importa, compruébalo en el código: la documentación puede ir por d
 
 ## Comprobar
 
-`nice -n 19 npm run build`.
+`nice -n 19 npx vite build`.
 
 ## Antes de dar un cambio por terminado
 

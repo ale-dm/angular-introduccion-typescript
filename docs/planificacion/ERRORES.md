@@ -4,4 +4,6 @@ Fallos concretos **sin corregir**. Al corregir uno, se borra de aquí y se apunt
 
 **Gravedad:** 🔴 pierde dinero o datos · 🟠 comportamiento incorrecto · 🟢 detalle.
 
-Ninguno apuntado.
+| ID | Error | Área | Gravedad | Falta |
+|---|---|---|---|---|
+| E-01 | `npm run build` falla en `tsc`: los ejercicios declaran variables que no usan | Compilación | 🟢 | Usarlas o relajar `noUnusedLocals` en `tsconfig.json` |
